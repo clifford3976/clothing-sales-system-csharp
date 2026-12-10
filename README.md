@@ -1,9 +1,31 @@
-# SiStemaDeVentasDeRopas-final-
+# Clothing Sales Management System — C#
 
-es un sistema que se basa en la venta de ropas para hombres coomo mujeres
-tiene un registro de cliente donde se va a guardar los datos del cliente
-un registro de ropas para guardar los datos de una ropa
-un registro de entrada de ropas para entrar la cantidad de ropa que tiene el registro de ropas en el inventario 
-un registro de usuario para guardar los datos de un usuario
-y un registro de factura para facturar las ropas de un cliente
-a cada registro tiene una consulta y un reporte donde se puede imprimir todas las informaciones que contiene el proyecto
+![C#](https://img.shields.io/badge/Language-C%23-512BD4)
+![MySQL](https://img.shields.io/badge/Database-MySQL-4479A1)
+![Project](https://img.shields.io/badge/Project-Academic-success)
+
+## Overview
+
+A clothing sales management system developed as part of the Applied Programming I course during my undergraduate studies.
+
+The application manages the sale of men's and women's clothing, integrating customer management, inventory control, user registration, and billing.
+
+## Main Features
+
+- Customer registration and management.
+- Clothing and product registration.
+- Inventory and stock entry management.
+- User management.
+- Sales and invoice generation.
+- Data queries and printable reports.
+
+## Technologies
+
+- C#
+- MySQL
+
+## Author
+
+**Clifford Jeffrey Millien**
+
+Academic project — Applied Programming I.
